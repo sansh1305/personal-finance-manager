@@ -1,0 +1,17 @@
+# Python cache and virtual env
+__pycache__/
+*.pyc
+backend/__pycache__/
+
+# Local DB and temp data
+backend/data_dev.db
+*.sqlite
+*.db
+
+# Virtual environments
+venv/
+backend/venv/
+
+# System files
+.DS_Store
+Thumbs.db

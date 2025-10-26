@@ -1,0 +1,5 @@
+# Hugging Face API Configuration
+# Get your API token from: https://huggingface.co/settings/tokens
+# Replace 'your-huggingface-token-here' with your actual token
+
+HUGGINGFACE_API_TOKEN=your-huggingface-token-here
